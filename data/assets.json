@@ -1,0 +1,286 @@
+[
+ {
+  "id": "HDFCX",
+  "name": "Large private bank",
+  "kind": "stock",
+  "sector": "banking",
+  "risk": 3,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "ICBK",
+  "name": "Second private bank",
+  "kind": "stock",
+  "sector": "banking",
+  "risk": 3,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "PSUB",
+  "name": "State-owned bank",
+  "kind": "stock",
+  "sector": "banking",
+  "risk": 4,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "INFT",
+  "name": "Large IT services",
+  "kind": "stock",
+  "sector": "it",
+  "risk": 3,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "TCSX",
+  "name": "IT services #2",
+  "kind": "stock",
+  "sector": "it",
+  "risk": 3,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "MIDIT",
+  "name": "Mid-size IT services",
+  "kind": "stock",
+  "sector": "it",
+  "risk": 4,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "RELX",
+  "name": "Oil to telecom conglomerate",
+  "kind": "stock",
+  "sector": "energy",
+  "risk": 3,
+  "equity_frac": 1,
+  "tags": [
+   "fossil"
+  ]
+ },
+ {
+  "id": "ONGX",
+  "name": "Oil and gas explorer",
+  "kind": "stock",
+  "sector": "energy",
+  "risk": 4,
+  "equity_frac": 1,
+  "tags": [
+   "fossil"
+  ]
+ },
+ {
+  "id": "ITCX",
+  "name": "Cigarettes and FMCG",
+  "kind": "stock",
+  "sector": "fmcg",
+  "risk": 3,
+  "equity_frac": 1,
+  "tags": [
+   "tobacco"
+  ]
+ },
+ {
+  "id": "HULX",
+  "name": "Household FMCG",
+  "kind": "stock",
+  "sector": "fmcg",
+  "risk": 3,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "UBRW",
+  "name": "Brewer",
+  "kind": "stock",
+  "sector": "fmcg",
+  "risk": 4,
+  "equity_frac": 1,
+  "tags": [
+   "alcohol"
+  ]
+ },
+ {
+  "id": "SUNP",
+  "name": "Pharma major",
+  "kind": "stock",
+  "sector": "pharma",
+  "risk": 3,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "BIOC",
+  "name": "Small biotech",
+  "kind": "stock",
+  "sector": "pharma",
+  "risk": 5,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "MARX",
+  "name": "Car maker",
+  "kind": "stock",
+  "sector": "auto",
+  "risk": 4,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "EVST",
+  "name": "EV startup",
+  "kind": "stock",
+  "sector": "auto",
+  "risk": 5,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "BHDF",
+  "name": "Defence electronics",
+  "kind": "stock",
+  "sector": "defence",
+  "risk": 4,
+  "equity_frac": 1,
+  "tags": [
+   "weapons"
+  ]
+ },
+ {
+  "id": "GAMZ",
+  "name": "Online gaming platform",
+  "kind": "stock",
+  "sector": "media",
+  "risk": 5,
+  "equity_frac": 1,
+  "tags": [
+   "gambling"
+  ]
+ },
+ {
+  "id": "STLX",
+  "name": "Steel producer",
+  "kind": "stock",
+  "sector": "metals",
+  "risk": 5,
+  "equity_frac": 1,
+  "tags": [
+   "fossil"
+  ]
+ },
+ {
+  "id": "NIFTY",
+  "name": "Nifty 50 index fund",
+  "kind": "fund",
+  "sector": "diversified",
+  "risk": 3,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "MIDCP",
+  "name": "Midcap 150 index fund",
+  "kind": "fund",
+  "sector": "diversified",
+  "risk": 4,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "SMLCP",
+  "name": "Smallcap fund",
+  "kind": "fund",
+  "sector": "diversified",
+  "risk": 5,
+  "equity_frac": 1,
+  "tags": []
+ },
+ {
+  "id": "BALAD",
+  "name": "Balanced advantage fund",
+  "kind": "fund",
+  "sector": "diversified",
+  "risk": 3,
+  "equity_frac": 0.6,
+  "tags": []
+ },
+ {
+  "id": "EQSAV",
+  "name": "Equity savings fund",
+  "kind": "fund",
+  "sector": "diversified",
+  "risk": 2,
+  "equity_frac": 0.35,
+  "tags": []
+ },
+ {
+  "id": "CRDRF",
+  "name": "Credit risk debt fund",
+  "kind": "fund",
+  "sector": "credit",
+  "risk": 4,
+  "equity_frac": 0,
+  "tags": []
+ },
+ {
+  "id": "GS10Y",
+  "name": "10Y government bond",
+  "kind": "bond",
+  "sector": "sovereign",
+  "risk": 2,
+  "equity_frac": 0,
+  "tags": []
+ },
+ {
+  "id": "GS03Y",
+  "name": "3Y government bond",
+  "kind": "bond",
+  "sector": "sovereign",
+  "risk": 1,
+  "equity_frac": 0,
+  "tags": []
+ },
+ {
+  "id": "AAACP",
+  "name": "AAA corporate bond",
+  "kind": "bond",
+  "sector": "credit",
+  "risk": 2,
+  "equity_frac": 0,
+  "tags": []
+ },
+ {
+  "id": "PSUBD",
+  "name": "PSU bond",
+  "kind": "bond",
+  "sector": "credit",
+  "risk": 2,
+  "equity_frac": 0,
+  "tags": []
+ },
+ {
+  "id": "GOLDB",
+  "name": "Gold ETF",
+  "kind": "gold",
+  "sector": "commodity",
+  "risk": 3,
+  "equity_frac": 0,
+  "tags": []
+ },
+ {
+  "id": "LIQFD",
+  "name": "Liquid fund",
+  "kind": "liquid",
+  "sector": "cash",
+  "risk": 1,
+  "equity_frac": 0,
+  "tags": []
+ }
+]
