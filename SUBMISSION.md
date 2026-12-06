@@ -2,7 +2,7 @@ Submission Header: Problem 5 – Autonomous Portfolio Management System
 Candidate Name: G B Danush Kanth
 Institution & Roll Identifier: VIT Chennai | 23BRS1190
 GitHub Repository Link: https://github.com/DanKan0517-then/yubi-challenge-portfolio
-Target Commit Hash: <fill in after final commit>
+Target Commit Hash: 13d9d613eead66a9be782fd444ad79f579d4b154
 
 ## 1. Problem Definition
 
